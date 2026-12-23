@@ -28,4 +28,3 @@ pip install -r requirements.txt
 python app.py
 ```
 
-postgresql://test:yH2WpBOfe5tiN0riNOz8ocCeYPJLtIud@dpg-dclsf22fngtc73dmlj0g-a.virginia-postgres.render.com/agenticwriter_et8f
